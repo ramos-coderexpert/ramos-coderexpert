@@ -1,5 +1,7 @@
 # 👨‍💻 Lucas Ramos
 
+[![Leia em português](https://custom-icon-badges.demolab.com/badge/Leia_em_portugu%C3%AAs-555555?style=for-the-badge&logo=globe&logoColor=white)](https://github.com/ramos-coderexpert/ramos-coderexpert/blob/main/README.md)
+
 **`Senior Software Engineer · .NET Backend`**
 
 I've been building software for 7 years, with a focus on .NET backend. I've worked on systems for the healthcare, education, automotive and financial sectors, in Brazilian and international teams, with fluent English.
@@ -8,7 +10,6 @@ Along the way, I've built APIs, system integrations and database solutions, work
 
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white)](https://www.linkedin.com/in/lucas-ramos-dotnet-developer)
 [![E-mail](https://custom-icon-badges.demolab.com/badge/Email-0078D4?style=for-the-badge&logo=mail&logoColor=white)](mailto:lucas.ramos.pessoa@hotmail.com)
-[![Leia em português](https://custom-icon-badges.demolab.com/badge/Leia_em_portugu%C3%AAs-555555?style=for-the-badge&logo=globe&logoColor=white)](https://github.com/ramos-coderexpert/ramos-coderexpert/blob/main/README.md)
 
 ### 🛠️ Languages and technologies
 
