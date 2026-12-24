@@ -1,33 +1,51 @@
-# Lucas Ramos
+# 👨‍💻 Lucas Ramos
 
-**Senior Software Engineer · .NET Backend**\
-C# · .NET Core · Oracle · Microservices · RabbitMQ · Azure DevOps · Kubernetes
+**`Analista Desenvolvedor .NET Sênior · Backend`**
 
-Backend engineer with 7 years of experience. I currently build and maintain around 30 .NET projects at a Brazilian brokerage firm, including the client portal, built on microservices, and I own the Oracle databases for internal and third-party systems.
+Desenvolvo software há 7 anos, com foco em backend .NET. Já trabalhei em sistemas para os setores de saúde, educação, automotivo e financeiro, em times brasileiros e internacionais, com inglês fluente.
 
-- **Performance:** optimized an EF Core endpoint from ~2 min to ~10 s without changing business rules.
-- **Integrations:** REST, gRPC, SOAP, RabbitMQ and SINACOR (B3's back-office platform). At BMW Group US, MuleSoft and AWS API Gateway in the Siebel-to-Salesforce CRM migration.
-- **Databases:** Oracle (PL/SQL, stored procedures, query analysis), SQL Server and MongoDB.
-- **Continuous delivery:** Azure DevOps (Repos and Pipelines), Docker and Kubernetes.
-- **People:** mentor the interns on my team; trained ~10 people on MuleSoft at BMW Group US.
-- **AI in my daily work:** Claude Code and GitHub Copilot.
+Nesse caminho, construí APIs, integrações entre sistemas e soluções em banco de dados, trabalhei com front-end em Angular e ajudei a capacitar outros desenvolvedores. Minha formação é em Análise e Desenvolvimento de Sistemas, pela UNINOVE.
 
-I care about backend systems that stay fast and reliable as they grow: lean data access, well-defined integrations and changes that preserve business rules.
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white)](https://www.linkedin.com/in/lucas-ramos-dotnet-developer)
+[![E-mail](https://custom-icon-badges.demolab.com/badge/E--mail-0078D4?style=for-the-badge&logo=mail&logoColor=white)](mailto:lucas.ramos.pessoa@hotmail.com)
+[![Read in English](https://custom-icon-badges.demolab.com/badge/Read_in_English-555555?style=for-the-badge&logo=globe&logoColor=white)](https://github.com/ramos-coderexpert/ramos-coderexpert/blob/main/README.en.md)
 
-> Most of my professional code lives in private corporate repositories. Here you'll find personal projects and studies.
+### 🛠️ Linguagens e tecnologias
 
-## Tech stack
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="40" height="32">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" title=".NET" width="40" height="32">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/oracle/oracle-original.svg" alt="Oracle" title="Oracle" width="40" height="32">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" title="SQL Server" width="40" height="32">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="40" height="32">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ" title="RabbitMQ" width="40" height="32">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="32">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="40" height="32">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azuredevops/azuredevops-original.svg" alt="Azure DevOps" title="Azure DevOps" width="40" height="32">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/angular/angular-original.svg" alt="Angular" title="Angular" width="40" height="32">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="40" height="32">
+</p>
 
-- **Backend:** C#, .NET Core / .NET 6+, ASP.NET Core, EF Core, Dapper, gRPC, REST, SOAP, SignalR, JWT
-- **AI:** Claude Code, GitHub Copilot, ChatGPT
-- **Databases:** Oracle (PL/SQL), SQL Server, MongoDB
-- **Messaging & integration:** RabbitMQ, MuleSoft, MUnit, AWS API Gateway
-- **DevOps:** Azure DevOps, GitHub Actions, Docker, Kubernetes
-- **Quality & observability:** SonarQube, Splunk
-- **Architecture:** Microservices, DDD, MVC, Repository, Unit of Work
-- **Front-end:** Angular 20, TypeScript, NgRx, Jasmine
+- **Backend:** C#, .NET, ASP.NET Core, EF Core, Dapper
+- **Dados:** Oracle (PL/SQL), SQL Server, MongoDB
+- **Integração:** REST, gRPC, RabbitMQ
+- **Entrega:** Azure DevOps, Docker, Kubernetes
+- **Também já usei:** Angular, TypeScript, MuleSoft, AWS API Gateway
 
-## Contact
+### 📌 Projetos em destaque
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-ramos-dotnet-developer)
-[![E-mail](https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge)](mailto:lucas.ramos.pessoa@hotmail.com)
+Meu código profissional é privado. Aqui estão projetos pessoais e estudos.
+
+- **[GestaoDeVendas](https://github.com/ramos-coderexpert/GestaoDeVendas)** (projeto pessoal): API que confere o saldo do cliente e o estoque antes de registrar cada venda. .NET 8, SQL Server, JWT, Docker e mais de 400 testes (xUnit).
+- **[APICatalogo](https://github.com/ramos-coderexpert/APICatalogo)** (estudo): API de catálogo de produtos com login por JWT, paginação e limite de requisições. .NET 8, SQL Server e xUnit.
+
+### 📊 Estatísticas
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramos-coderexpert&theme=tokyonight&layout=compact&langs_count=6&hide_border=true&custom_title=Linguagens" alt="Linguagens mais usadas nos repositórios públicos" height="150">
+  <img src="https://streak-stats.demolab.com/?user=ramos-coderexpert&theme=tokyonight&locale=pt_BR&hide_current_streak=true&hide_longest_streak=true&card_width=300&card_height=165&hide_border=true" alt="Total de contribuições no GitHub" height="150">
+</p>
+
+### 📫 Contato
+
+[lucas.ramos.pessoa@hotmail.com](mailto:lucas.ramos.pessoa@hotmail.com) · [LinkedIn](https://www.linkedin.com/in/lucas-ramos-dotnet-developer)
