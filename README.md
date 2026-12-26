@@ -37,7 +37,7 @@ Nesse caminho, construí APIs, integrações entre sistemas e soluções em banc
 
 Meu código profissional é privado. Aqui estão projetos pessoais e estudos.
 
-- **[GestaoDeVendas](https://github.com/ramos-coderexpert/GestaoDeVendas)** (projeto pessoal): API que confere o saldo do cliente e o estoque antes de registrar cada venda. .NET 8, SQL Server, JWT, Docker e mais de 400 testes (xUnit).
+- **[GestaoDeVendas](https://github.com/ramos-coderexpert/GestaoDeVendas)** (projeto pessoal): API que confere o saldo do cliente e o estoque antes de registrar cada venda. .NET 8, SQL Server, JWT, Docker e mais de 550 testes (xUnit).
 - **[APICatalogo](https://github.com/ramos-coderexpert/APICatalogo)** (estudo): API de catálogo de produtos com login por JWT, paginação e limite de requisições. .NET 8, SQL Server e xUnit.
 
 ### 📊 Estatísticas
